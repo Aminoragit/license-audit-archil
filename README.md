@@ -10,6 +10,8 @@ logic is adapted from
 find licenses that are risky for commercial use proactively and flag them with
 a safer alternative, instead of blocking after the fact.
 
+**Demo video:** https://youtu.be/HpsGVyHMgSA
+
 ## What it does
 
 - Walks a project tree and finds license declarations in `LICENSE`/`COPYING`
