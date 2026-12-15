@@ -1,0 +1,96 @@
+{
+  "store": "local",
+  "project": "audit-demo-bd96eba6be",
+  "steps": [
+    {
+      "operation": "scan",
+      "exit": 1,
+      "result": {
+        "store": "local",
+        "sha256": "bb4d1a666f1c709e2dde8a09d0468671437ce5010866f15f0a1926d89d7e27a6",
+        "ts": "2026-12-15T00:18:22.443887+00:00",
+        "project": "audit-demo-bd96eba6be",
+        "scan_id": "0b3f1628b85a4380a5a4de70a59d7c95",
+        "findings": [
+          {
+            "source": "LICENSE",
+            "license": "MIT",
+            "class": "permissive",
+            "recommendation": "Allowlisted declaration. Check notices, attribution and other terms."
+          },
+          {
+            "source": "package.json",
+            "license": "APACHE-2.0",
+            "class": "permissive",
+            "recommendation": "Allowlisted declaration. Check notices, attribution and other terms."
+          },
+          {
+            "source": "vendor/gpl-lib/LICENSE",
+            "license": "GPL-3.0",
+            "class": "copyleft",
+            "recommendation": "Review source, distribution and network-use obligations for this use case."
+          }
+        ],
+        "risky": 1
+      }
+    },
+    {
+      "operation": "scan",
+      "exit": 0,
+      "result": {
+        "store": "local",
+        "sha256": "4df1b40986195c985c32d7e5c327c888f346d5e51b95e1f10b1f17bbf3309c00",
+        "ts": "2026-12-15T00:18:22.499898+00:00",
+        "project": "audit-demo-bd96eba6be",
+        "scan_id": "1370ba2fb77e4ac5b5c52388cc5a2cdc",
+        "findings": [
+          {
+            "source": "LICENSE",
+            "license": "MIT",
+            "class": "permissive",
+            "recommendation": "Allowlisted declaration. Check notices, attribution and other terms."
+          },
+          {
+            "source": "package.json",
+            "license": "APACHE-2.0",
+            "class": "permissive",
+            "recommendation": "Allowlisted declaration. Check notices, attribution and other terms."
+          }
+        ],
+        "risky": 0
+      }
+    },
+    {
+      "operation": "verify",
+      "exit": 0,
+      "result": "local store: scan_id=0b3f1628b85a4380a5a4de70a59d7c95 sha256=bb4d1a666f1c709e2dde8a09d0468671437ce5010866f15f0a1926d89d7e27a6"
+    },
+    {
+      "operation": "verify",
+      "exit": 0,
+      "result": "local store: scan_id=1370ba2fb77e4ac5b5c52388cc5a2cdc sha256=4df1b40986195c985c32d7e5c327c888f346d5e51b95e1f10b1f17bbf3309c00"
+    },
+    {
+      "operation": "compare",
+      "exit": 0,
+      "result": {
+        "project": "audit-demo-bd96eba6be",
+        "before": "0b3f1628b85a4380a5a4de70a59d7c95",
+        "after": "1370ba2fb77e4ac5b5c52388cc5a2cdc",
+        "before_findings": 3,
+        "after_findings": 2,
+        "added": [],
+        "still_flagged": [],
+        "no_longer_observed": [
+          {
+            "source": "vendor/gpl-lib/LICENSE",
+            "license": "GPL-3.0",
+            "class": "copyleft",
+            "count": 1
+          }
+        ],
+        "review": 0
+      }
+    }
+  ]
+}

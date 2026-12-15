@@ -3,3 +3,7 @@ __pycache__/
 .audit-local/
 .env
 .venv/
+
+# Receipts can include internal paths and findings. Publish only reviewed samples.
+/my-receipts.json
+/live-receipts.json
